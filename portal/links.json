@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-19",
+  "updated_at": "2026-12-07",
   "portal_title": "MY WORKSPACE",
   "items": [
     {
@@ -41,6 +41,19 @@
       "label": "임상·주가 차트",
       "environment": "production",
       "order": 25
+    },
+    {
+      "id": "gamma-squeeze-tracker",
+      "title": "감마스퀴즈 분석 대시보드",
+      "subtitle": "Gamma Squeeze Tracker",
+      "description": "미국 주식옵션 후보와 감마·수급 연구, 모의투자 검증 현황을 확인합니다.",
+      "href": "https://gamma-squeeze-tracker.shnboy.workers.dev/",
+      "category": "invest",
+      "visual": "tech",
+      "icon": "trend",
+      "label": "옵션·감마 연구",
+      "environment": "preview",
+      "order": 27
     },
     {
       "id": "auction-radar",
